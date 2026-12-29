@@ -1,6 +1,6 @@
 import React, { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
-import { ARCHIVE_METRICS, PHILOSOPHY_PILLARS } from '../data/estatesData';
+import { ARCHIVE_METRICS, estateImage, PHILOSOPHY_PILLARS } from '../data/estatesData';
 import { RevealBlock } from './RevealMotion';
 
 export function PhilosophySection() {
@@ -45,13 +45,13 @@ export function PhilosophySection() {
 
           <div className="philosophy__collage">
             <img
-              src="/images/travertine-study.jpg"
+              src={estateImage('travertine-study.jpg')}
               alt="Sculptural honed Roman travertine staircase illuminated by late-afternoon chiaroscuro light"
               className="philosophy__img-main"
               decoding="async"
             />
             <motion.img
-              src="/images/reflective-pavilion.jpg"
+              src={estateImage('reflective-pavilion.jpg')}
               alt="Monolithic black basalt and board-formed concrete gallery corridor with patinated bronze rail"
               className="philosophy__img-sub"
               style={{ y: subParallaxY }}

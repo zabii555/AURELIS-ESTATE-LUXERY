@@ -2,13 +2,15 @@
    AURELIS ESTATES — Curated Architectural Portfolio & Advisory Data
    ========================================================================== */
 
+export const estateImage = (filename) => `${import.meta.env.BASE_URL}images/${filename}`;
+
 export const HERO_ESTATE = {
   eyebrow: 'PRIVATE PROPERTY COLLECTION',
   headlineLines: ['Beyond Ordinary.', 'Beyond Expectations.'],
   supportingText: 'Discover exceptional residences designed for extraordinary living.',
   primaryCta: 'EXPLORE COLLECTION',
   secondaryCta: 'PRIVATE CONSULTATION',
-  image: '/images/hero-mansion.jpg',
+  image: estateImage('hero-mansion.jpg'),
   imageAlt:
     'Cantilevered charcoal limestone and bronze cliffside mansion overlooking calm Mediterranean waters at twilight',
   telemetry: {
@@ -43,18 +45,18 @@ export const RESIDENCES = [
       'Anchored directly into coastal bedrock, Villa Cap Aurelia suspends twin glass-and-limestone pavilions above the Cap Ferrat peninsula.',
     narrative:
       'Conceived as an exercise in horizon erasure, every living volume opens effortlessly onto heated stone terraces and a thirty-two-meter black basalt infinity basin. Subterranean chambers house a private wellness hammam, screening atelier, and climate-controlled collection vault.',
-    heroImage: '/images/hero-mansion.jpg',
+    heroImage: estateImage('hero-mansion.jpg'),
     gallery: [
       {
-        src: '/images/hero-mansion.jpg',
+        src: estateImage('hero-mansion.jpg'),
         caption: 'West elevation cantilevered over coastal limestone headland at dusk',
       },
       {
-        src: '/images/aegean-infinity.jpg',
+        src: estateImage('aegean-infinity.jpg'),
         caption: 'Heated Roman travertine terrace with sunken fire hearth',
       },
       {
-        src: '/images/travertine-study.jpg',
+        src: estateImage('travertine-study.jpg'),
         caption: 'Sculptural travertine gallery stair with patinated bronze rail',
       },
     ],
@@ -85,18 +87,18 @@ export const RESIDENCES = [
       'Elevated basalt plinths hover above a quiet moss garden and spring-fed reflection pond along the misty western ridge of Kyoto.',
     narrative:
       'Inspired by centuries-old tea estate proportions yet engineered for contemporary museum living, Kanso Pavilion choreographs shifting mist, cedar fragrance, and diffused lantern warmth. Acoustic timber joinery isolates every pavilion into complete meditative silence.',
-    heroImage: '/images/kanso-pavilion.jpg',
+    heroImage: estateImage('kanso-pavilion.jpg'),
     gallery: [
       {
-        src: '/images/kanso-pavilion.jpg',
+        src: estateImage('kanso-pavilion.jpg'),
         caption: 'Dawn mist rising across the yakisugi cedar wing and reflection basin',
       },
       {
-        src: '/images/reflective-pavilion.jpg',
+        src: estateImage('reflective-pavilion.jpg'),
         caption: 'Subterranean gallery corridor in board-formed concrete and bronze',
       },
       {
-        src: '/images/interior-atelier.jpg',
+        src: estateImage('interior-atelier.jpg'),
         caption: 'Private listening salon finished in walnut and warm leather',
       },
     ],
@@ -127,18 +129,18 @@ export const RESIDENCES = [
       'Rising cleanly from the Oberbort ridge, Chalet Aurelia pairs dark alpine slate cantilevers with hearth-lit double-height glass salons.',
     narrative:
       'Directly accessible via private heated tunnel from the Oberbort ridge road, the residence balances dramatic alpine transparency with enveloping timber warmth. Features include a 22-meter indoor basalt thermal spa, ski-in preparation salon, and private vintage vault.',
-    heroImage: '/images/chalet-aurelia.jpg',
+    heroImage: estateImage('chalet-aurelia.jpg'),
     gallery: [
       {
-        src: '/images/chalet-aurelia.jpg',
+        src: estateImage('chalet-aurelia.jpg'),
         caption: 'Blue hour facade overlooking the Gstaad valley and Bernese peaks',
       },
       {
-        src: '/images/penthouse-atelier.jpg',
+        src: estateImage('penthouse-atelier.jpg'),
         caption: 'Double-height principal salon and travertine hearth',
       },
       {
-        src: '/images/interior-atelier.jpg',
+        src: estateImage('interior-atelier.jpg'),
         caption: 'Winter library lounge in smoked oak and natural bouclé',
       },
     ],
@@ -169,18 +171,18 @@ export const RESIDENCES = [
       'Hand-dressed local limestone arches frame tranquil Mediterranean sea views around a centuries-old solitary olive courtyard.',
     narrative:
       'Designed around Mediterranean shadow play, tall slatted bronze screens filter harsh afternoon light into crisp geometry across honed stone floors. A private limestone footpath descends through wild rosemary terraces toward a secluded sea cove.',
-    heroImage: '/images/casa-mirador.jpg',
+    heroImage: estateImage('casa-mirador.jpg'),
     gallery: [
       {
-        src: '/images/casa-mirador.jpg',
+        src: estateImage('casa-mirador.jpg'),
         caption: 'Arched limestone loggia and solitary olive tree above the Balearic Sea',
       },
       {
-        src: '/images/aegean-infinity.jpg',
+        src: estateImage('aegean-infinity.jpg'),
         caption: 'Elevated sea-horizon travertine pool terrace at twilight',
       },
       {
-        src: '/images/travertine-study.jpg',
+        src: estateImage('travertine-study.jpg'),
         caption: 'Afternoon chiaroscuro across interior monolithic stone stairs',
       },
     ],
@@ -211,18 +213,18 @@ export const RESIDENCES = [
       'Crowns a landmark cast-iron and bronze tower with twenty-foot curved glazing, museum climate systems, and panoramic Hudson twilight views.',
     narrative:
       'Private high-speed keyed elevator access opens directly into a sculptural gallery foyer anchored by a monolithic floor-to-ceiling Roman travertine fireplace. Wrap-around loggia terraces transform Manhattan’s skyline into an intimate private horizon.',
-    heroImage: '/images/penthouse-atelier.jpg',
+    heroImage: estateImage('penthouse-atelier.jpg'),
     gallery: [
       {
-        src: '/images/penthouse-atelier.jpg',
+        src: estateImage('penthouse-atelier.jpg'),
         caption: 'Double-height curved bronze salon overlooking twilight Manhattan',
       },
       {
-        src: '/images/villa-courtyard.jpg',
+        src: estateImage('villa-courtyard.jpg'),
         caption: 'Private dining gallery and sculptural oak architectural wall',
       },
       {
-        src: '/images/interior-atelier.jpg',
+        src: estateImage('interior-atelier.jpg'),
         caption: 'Collector study with custom brass lighting and tailored seating',
       },
     ],
@@ -253,18 +255,18 @@ export const RESIDENCES = [
       'Nestled around ancient coastal eucalyptus trees, warm vertical timber volumes open entirely onto dusk-lit dining pavilions.',
     narrative:
       'Built to recede quietly beneath its mature canopy, Solis Compound blurs indoor galleries and outdoor twilight clearings through automated blackened-steel pocket walls.',
-    heroImage: '/images/villa-pacific.jpg',
+    heroImage: estateImage('villa-pacific.jpg'),
     gallery: [
       {
-        src: '/images/villa-pacific.jpg',
+        src: estateImage('villa-pacific.jpg'),
         caption: 'Redwood and blackened-steel courtyard framing ancient eucalyptus',
       },
       {
-        src: '/images/villa-courtyard.jpg',
+        src: estateImage('villa-courtyard.jpg'),
         caption: 'Retractable glass courtyard pavilion for indoor-outdoor entertaining',
       },
       {
-        src: '/images/reflective-pavilion.jpg',
+        src: estateImage('reflective-pavilion.jpg'),
         caption: 'Board-formed concrete arrival ramp with subtle bronze lighting',
       },
     ],
@@ -312,7 +314,7 @@ export const EXCLUSIVE_LOCATIONS = [
     seasonWindow: 'May — October',
     summary:
       'Cliff-carved limestone sanctuaries overlooking deep Mediterranean coves, private yacht moorings, and pine-shaded peninsulas.',
-    image: '/images/hero-mansion.jpg',
+    image: estateImage('hero-mansion.jpg'),
   },
   {
     id: 'kyoto',
@@ -324,7 +326,7 @@ export const EXCLUSIVE_LOCATIONS = [
     seasonWindow: 'March — November',
     summary:
       'Monastic stillness rendered in charred cedar, mossy spring gardens, and contemporary timber engineering nestled along protected mountain ridges.',
-    image: '/images/kanso-pavilion.jpg',
+    image: estateImage('kanso-pavilion.jpg'),
   },
   {
     id: 'gstaad',
@@ -336,7 +338,7 @@ export const EXCLUSIVE_LOCATIONS = [
     seasonWindow: 'December — April',
     summary:
       'Ultra-discreet ski-in sanctuaries combining Swiss structural mastery, private subterranean spas, and unobstructed Bernese Alps vistas.',
-    image: '/images/chalet-aurelia.jpg',
+    image: estateImage('chalet-aurelia.jpg'),
   },
   {
     id: 'mallorca',
@@ -348,7 +350,7 @@ export const EXCLUSIVE_LOCATIONS = [
     seasonWindow: 'April — October',
     summary:
       'Sun-drenched Marès limestone residences terraced above turquoise coves between ancient olive groves and the Serra de Tramuntana.',
-    image: '/images/casa-mirador.jpg',
+    image: estateImage('casa-mirador.jpg'),
   },
   {
     id: 'manhattan',
@@ -360,7 +362,7 @@ export const EXCLUSIVE_LOCATIONS = [
     seasonWindow: 'Year-Round',
     summary:
       'Full-floor architectural triplexes and landmark sky ateliers with private keyed elevators, museum climate control, and sweeping river horizons.',
-    image: '/images/penthouse-atelier.jpg',
+    image: estateImage('penthouse-atelier.jpg'),
   },
   {
     id: 'big-sur',
@@ -372,7 +374,7 @@ export const EXCLUSIVE_LOCATIONS = [
     seasonWindow: 'Year-Round',
     summary:
       'Expansive coastal bluff acreage shaped from old-growth redwood, blackened steel, and glass overlooking raw Pacific horizons.',
-    image: '/images/villa-pacific.jpg',
+    image: estateImage('villa-pacific.jpg'),
   },
 ];
 
@@ -382,7 +384,7 @@ export const ARCHITECTURAL_DISCIPLINES = [
     title: 'Cantilever, Horizon & Daylight',
     description:
       'We champion structural boldness that never shouts. Post-tensioned stone cantilevers, cornerless motorized glazing, and recessed shadow gaps make mass feel weightless above sea, snow, or forest canopy.',
-    image: '/images/travertine-study.jpg',
+    image: estateImage('travertine-study.jpg'),
     specs: [
       { label: 'Acoustic Isolation', value: 'NC-18 Studio Grade' },
       { label: 'Glazing Profile', value: '18mm Sightline Bronze' },
@@ -393,7 +395,7 @@ export const ARCHITECTURAL_DISCIPLINES = [
     title: 'Honed Travertine, Slate & Bronze',
     description:
       'Every surface ages with dignity rather than obsolescence. Vein-cut Roman travertine, hand-brushed living bronze, limewash mineral plaster, and kiln-charred cedar acquire deeper patina across decades.',
-    image: '/images/reflective-pavilion.jpg',
+    image: estateImage('reflective-pavilion.jpg'),
     specs: [
       { label: 'Stone Provenance', value: 'Tivoli & Vals Quarries' },
       { label: 'Metal Finish', value: 'Hand-Waxed Muntz Bronze' },
@@ -404,7 +406,7 @@ export const ARCHITECTURAL_DISCIPLINES = [
     title: 'Microclimate & Seamless Stillness',
     description:
       'True luxury is effortless physical calm: radiant stone floors, silent geothermal conditioning, circadian museum-spectrum lighting, and subterranean wellness sanctuaries tuned to each latitude.',
-    image: '/images/aegean-infinity.jpg',
+    image: estateImage('aegean-infinity.jpg'),
     specs: [
       { label: 'Lighting Calibration', value: '98 CRI Circadian' },
       { label: 'Energy Autonomy', value: 'Geothermal + Solar Array' },
@@ -419,7 +421,7 @@ export const LIFESTYLE_GALLERY = [
     kicker: 'TWILIGHT HORIZON · AEGEAN & CÔTE D\'AZUR',
     caption: 'Saltwater travertine horizons suspended at sea level',
     residenceSlug: 'villa-cap-aurelia',
-    image: '/images/aegean-infinity.jpg',
+    image: estateImage('aegean-infinity.jpg'),
   },
   {
     id: 'gal-2',
@@ -427,7 +429,7 @@ export const LIFESTYLE_GALLERY = [
     kicker: 'CHIAROSCURO · ROME & MALLORCA',
     caption: 'Architectural daylight sculpted across Roman travertine',
     residenceSlug: 'casa-mirador-mallorca',
-    image: '/images/travertine-study.jpg',
+    image: estateImage('travertine-study.jpg'),
   },
   {
     id: 'gal-3',
@@ -435,7 +437,7 @@ export const LIFESTYLE_GALLERY = [
     kicker: 'MEDITATIVE STILLNESS · KYOTO',
     caption: 'Morning mist across moss gardens and charred cedar',
     residenceSlug: 'kanso-pavilion-kyoto',
-    image: '/images/kanso-pavilion.jpg',
+    image: estateImage('kanso-pavilion.jpg'),
   },
   {
     id: 'gal-4',
@@ -443,7 +445,7 @@ export const LIFESTYLE_GALLERY = [
     kicker: 'EVENING SALONS · TRIBECA & GSTAAD',
     caption: 'Intimate architectural interiors anchored by warm bronze light',
     residenceSlug: 'mercer-sky-atelier-manhattan',
-    image: '/images/interior-atelier.jpg',
+    image: estateImage('interior-atelier.jpg'),
   },
   {
     id: 'gal-5',
@@ -451,7 +453,7 @@ export const LIFESTYLE_GALLERY = [
     kicker: 'INDOOR-OUTDOOR PAVILIONS · PACIFIC & MEDITERRANEAN',
     caption: 'Thresholdless glass salons crafted for unhurried private gatherings',
     residenceSlug: 'solis-compound-big-sur',
-    image: '/images/villa-courtyard.jpg',
+    image: estateImage('villa-courtyard.jpg'),
   },
 ];
 
