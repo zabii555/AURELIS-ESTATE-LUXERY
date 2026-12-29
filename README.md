@@ -9,6 +9,11 @@ npm install
 npm run dev
 ```
 
+## Live Site
+
+The production site is deployed to [GitHub Pages](https://zabii555.github.io/AURELIS-ESTATE-LUXERY/).
+Pushing to `main` builds and deploys the site automatically.
+
 ## Production Build
 
 ```bash
